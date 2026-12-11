@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pt-perintis-transmisi-asiaa.github.io/sitemap.xml
